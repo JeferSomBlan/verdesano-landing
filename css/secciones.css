@@ -1,0 +1,589 @@
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  padding: 78px 0 72px;
+
+  background:
+    radial-gradient(circle at 12% 82%, rgba(34, 197, 94, 0.2), transparent 24%),
+    radial-gradient(circle at 92% 18%, rgba(34, 197, 94, 0.16), transparent 25%),
+    #f8fafc;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 72px;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 14px;
+  border-radius: 999px;
+
+  color: var(--green-deep);
+  background: var(--green-soft);
+
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.hero-content h1 {
+  margin: 24px 0 22px;
+
+  font-size: clamp(2.9rem, 4.2vw, 4.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.065em;
+}
+
+.hero-content p {
+  max-width: 520px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+  margin: 36px 0 32px;
+}
+
+.hero-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.avatar-stack {
+  display: flex;
+}
+
+.avatar-stack img {
+  width: 34px;
+  height: 34px;
+  margin-right: -10px;
+
+  object-fit: cover;
+  border: 3px solid var(--white);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-image-area {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 560px);
+}
+
+.hero-image-card {
+  position: relative;
+  overflow: hidden;
+
+  height: 430px;
+  border: 7px solid var(--white);
+  border-radius: 30px;
+  box-shadow: 0 24px 46px rgba(15, 23, 42, 0.16);
+}
+
+.hero-image-card img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-card {
+  position: absolute;
+  left: -52px;
+  bottom: 34px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  min-width: 240px;
+  padding: 16px 18px;
+
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(12px);
+}
+
+.floating-icon {
+  width: 44px;
+  height: 44px;
+
+  display: grid;
+  place-items: center;
+
+  color: var(--white);
+  background: var(--green);
+  border-radius: 13px;
+}
+
+.floating-card h3 {
+  margin-bottom: 2px;
+  font-size: 0.88rem;
+  letter-spacing: -0.02em;
+}
+
+.floating-card p {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.stats-section {
+  padding: 64px 0 84px;
+  background: var(--bg);
+}
+
+.stats-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+
+  background: #16843d;
+  border-radius: 30px;
+}
+
+.stats-box article {
+  position: relative;
+  padding: 44px 22px;
+  text-align: center;
+}
+
+.stats-box article:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+
+  width: 1px;
+  height: 50px;
+
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-50%);
+}
+
+.stats-box h2 {
+  color: var(--white);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  letter-spacing: -0.05em;
+}
+
+.stats-box p {
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.86rem;
+}
+
+.recipes-section {
+  padding: 70px 0 96px;
+  background: var(--bg);
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.recipe-card {
+  overflow: hidden;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+
+  transition: 0.25s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.recipe-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.recipe-img img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipe-img button {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+
+  width: 40px;
+  height: 40px;
+
+  color: var(--green);
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.recipe-body {
+  padding: 22px 24px 24px;
+}
+
+.recipe-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.recipe-meta span {
+  padding: 5px 10px;
+  border-radius: 999px;
+
+  color: var(--green-deep);
+  background: var(--green-soft);
+
+  font-size: 0.67rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.recipe-meta small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.recipe-body h3 {
+  margin-bottom: 9px;
+  font-size: 1.06rem;
+  letter-spacing: -0.025em;
+}
+
+.recipe-body p {
+  min-height: 48px;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+.recipe-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 22px;
+  padding-top: 20px;
+
+  border-top: 1px solid var(--border);
+}
+
+.recipe-footer strong {
+  color: var(--navy);
+  font-size: 0.92rem;
+}
+
+.recipe-footer small {
+  margin-left: 5px;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.recipe-footer span {
+  color: var(--navy);
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.recipe-footer span::first-letter {
+  color: #facc15;
+}
+
+.benefits-section {
+  padding: 76px 0 90px;
+  background: var(--white);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 34px;
+}
+
+.benefit-card {
+  text-align: center;
+}
+
+.benefit-icon {
+  width: 66px;
+  height: 66px;
+
+  display: grid;
+  place-items: center;
+
+  margin: 0 auto 20px;
+
+  background: var(--green-soft);
+  border-radius: 20px;
+
+  font-size: 1.85rem;
+}
+
+.benefit-card h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.benefit-card p {
+  max-width: 220px;
+  margin-inline: auto;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.testimonials-section {
+  padding: 76px 0 88px;
+  background: #f1f5f9;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 34px;
+}
+
+.testimonial-card {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 22px;
+
+  padding: 34px;
+
+  background: var(--white);
+  border-radius: 26px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+}
+
+.testimonial-card img {
+  width: 58px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 999px;
+}
+
+.stars {
+  margin-bottom: 10px;
+  color: #facc15;
+  letter-spacing: 2px;
+  font-size: 1rem;
+}
+
+.testimonial-content p {
+  margin-bottom: 20px;
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.testimonial-content h3 {
+  margin-bottom: 2px;
+  font-size: 0.9rem;
+  letter-spacing: -0.02em;
+}
+
+.testimonial-content span {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.cta-section {
+  padding: 82px 0 100px;
+  background: #f1f5f9;
+}
+
+.cta-box {
+  position: relative;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: 1fr 0.75fr;
+  align-items: center;
+  gap: 58px;
+
+  padding: 64px;
+  border-radius: 34px;
+
+  background:
+    radial-gradient(circle at 82% 82%, rgba(255, 255, 255, 0.14), transparent 30%),
+    #22c55e;
+}
+
+.cta-content h2 {
+  max-width: 560px;
+  color: var(--white);
+  font-size: clamp(2rem, 3.5vw, 3.1rem);
+}
+
+.cta-content p {
+  max-width: 570px;
+  margin: 24px 0 32px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.98rem;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.cta-image {
+  justify-self: center;
+  width: min(100%, 320px);
+  overflow: hidden;
+  box-shadow: 0 24px 46px rgba(15, 23, 42, 0.22);
+}
+
+.cta-image img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .hero-content {
+    max-width: 720px;
+  }
+
+  .hero-image-area {
+    justify-self: start;
+    width: min(100%, 680px);
+  }
+
+  .recipes-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 44px 0 54px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.2rem, 11vw, 3.1rem);
+    letter-spacing: -0.055em;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons,
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .hero-image-card {
+    height: 330px;
+    border-radius: 24px;
+  }
+
+  .floating-card {
+    position: static;
+    margin-top: 14px;
+    width: 100%;
+  }
+
+  .stats-section {
+    padding: 44px 0 60px;
+  }
+
+  .stats-box {
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 24px;
+  }
+
+  .stats-box article {
+    padding: 32px 18px;
+  }
+
+  .stats-box article:nth-child(2)::after {
+    display: none;
+  }
+
+  .stats-box article:nth-child(1),
+  .stats-box article:nth-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .recipes-section,
+  .benefits-section,
+  .testimonials-section,
+  .cta-section {
+    padding: 58px 0;
+  }
+
+  .recipes-grid,
+  .testimonials-grid,
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-box {
+    padding: 34px 24px;
+    border-radius: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-image-card {
+    height: 280px;
+  }
+
+  .stats-box {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-box article::after {
+    display: none;
+  }
+
+  .stats-box article {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .stats-box article:last-child {
+    border-bottom: none;
+  }
+}

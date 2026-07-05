@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VerdeSano | Bienestar Orgánico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/menu-toggle.css" />
+    <link rel="stylesheet" href="css/secciones.css" />
+    <link rel="stylesheet" href="css/formulario.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="top-header">
+        <a href="#" class="logo" aria-label="Ir al inicio">
+          <img src="img/logo1.png" alt="Logo VerdeSano" />
+        </a>
+
+        <button
+          class="hamburger-btn"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul class="menu-horizontal">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+
+            <li class="has-submenu">
+                <button class="submenu-trigger" type="button" aria-expanded="false">
+                    Recetas
+                    <span>▾</span>
+                </button>
+
+                <ul class="menu-vertical">
+                    <li><a href="#recetas">Recetas destacadas</a></li>
+                    <li><a href="#recetas">Vegano</a></li>
+                    <li><a href="#recetas">Keto</a></li>
+                    <li><a href="#recetas">Desayuno</a></li>
+                </ul>
+            </li>
+
+          <li><a href="#beneficios">Nutrición</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#comunidad">Comunidad</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="#" class="login-link">Iniciar Sesión</a>
+          <a href="#planes" class="btn btn-primary">Empezar Ahora</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge">
+              <span>🌿</span>
+              Nueva Guía de Bienestar 2024
+            </span>
+
+            <h1>Transforma tu alimentación de forma saludable</h1>
+
+            <p>
+              Descubre planes nutricionales personalizados, recetas orgánicas y una
+              comunidad dedicada al bienestar integral. Tu salud comienza en tu plato.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#planes" class="btn btn-primary btn-large">Comenzar Gratis</a>
+              <a href="#recetas" class="btn btn-outline-green btn-large">
+                <span>🖊</span>
+                Ver Catálogo
+              </a>
+            </div>
+
+            <div class="hero-social">
+              <div class="avatar-stack">
+                <img src="img/avatar-elena.png" alt="Usuaria VerdeSano" />
+                <img src="img/avatar-marcos.png" alt="Usuario VerdeSano" />
+                <img src="img/avatar-elena.png" alt="Usuaria VerdeSano" />
+              </div>
+
+              <span>+15,000 personas ya se unieron</span>
+            </div>
+          </div>
+
+          <div class="hero-image-area">
+            <div class="hero-glow"></div>
+
+            <div class="hero-image-card">
+              <img src="img/hero-bowl.png" alt="Bowl saludable con aguacate y vegetales" />
+            </div>
+
+            <div class="floating-card">
+              <div class="floating-icon">💧</div>
+              <div>
+                <h3>Salud Cardiovascular</h3>
+                <p>Mejora un 24% en 3 meses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-box">
+            <article>
+              <h2>94%</h2>
+              <p>Satisfacción</p>
+            </article>
+
+            <article>
+              <h2>500+</h2>
+              <p>Recetas Premium</p>
+            </article>
+
+            <article>
+              <h2>12M</h2>
+              <p>Platos Preparados</p>
+            </article>
+
+            <article>
+              <h2>24/7</h2>
+              <p>Soporte Nutricional</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="recipes-section" id="recetas">
+        <div class="container">
+          <div class="section-top">
+            <div>
+              <h2>Recetas Destacadas</h2>
+              <p>Platos de temporada seleccionados por nuestros chefs.</p>
+            </div>
+
+            <a href="#" class="link-green">Ver todas las recetas →</a>
+          </div>
+
+          <div class="recipes-grid">
+            <article class="recipe-card">
+              <div class="recipe-img">
+                <img src="img/recipe-1.png" alt="Morning Vitality Bowl" />
+                <button type="button" aria-label="Guardar receta">●</button>
+              </div>
+
+              <div class="recipe-body">
+                <div class="recipe-meta">
+                  <span>Vegano</span>
+                  <small>◷ 25 Min</small>
+                </div>
+
+                <h3>Morning Vitality Bowl</h3>
+
+                <p>
+                  Un blend denso en nutrientes con vegetales de temporada y semillas
+                  tostadas.
+                </p>
+
+                <div class="recipe-footer">
+                  <div>
+                    <strong>340</strong>
+                    <small>Kcal</small>
+                  </div>
+
+                  <span>★ 4.8</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="recipe-card">
+              <div class="recipe-img">
+                <img src="img/recipe-2.png" alt="Salmón Power Poke" />
+                <button type="button" aria-label="Guardar receta">●</button>
+              </div>
+
+              <div class="recipe-body">
+                <div class="recipe-meta">
+                  <span>Keto</span>
+                  <small>◷ 15 Min</small>
+                </div>
+
+                <h3>Salmón Power Poke</h3>
+
+                <p>
+                  Rico en Omega-3 con base de coliflor y aderezo cítrico especial.
+                </p>
+
+                <div class="recipe-footer">
+                  <div>
+                    <strong>420</strong>
+                    <small>Kcal</small>
+                  </div>
+
+                  <span>★ 5.0</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="recipe-card">
+              <div class="recipe-img">
+                <img src="img/recipe-3.png" alt="Berry Antioxidant Bowl" />
+                <button type="button" aria-label="Guardar receta">●</button>
+              </div>
+
+              <div class="recipe-body">
+                <div class="recipe-meta">
+                  <span>Desayuno</span>
+                  <small>◷ 10 Min</small>
+                </div>
+
+                <h3>Berry Antioxidant Bowl</h3>
+
+                <p>
+                  Energía pura para comenzar el día con superalimentos orgánicos.
+                </p>
+
+                <div class="recipe-footer">
+                  <div>
+                    <strong>280</strong>
+                    <small>Kcal</small>
+                  </div>
+
+                  <span>★ 4.7</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits-section" id="beneficios">
+        <div class="container">
+          <div class="section-center">
+            <h2>¿Por qué elegir VerdeSano?</h2>
+            <p>
+              Nuestra plataforma está diseñada para acompañarte en cada paso hacia una vida
+              más saludable.
+            </p>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <div class="benefit-icon">🌿</div>
+              <h3>100% Orgánico</h3>
+              <p>Ingredientes seleccionados de productores locales sostenibles.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-icon">💚</div>
+              <h3>Nutrición Personalizada</h3>
+              <p>Planes que se adaptan a tu biotipo y objetivos específicos.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-icon">🌱</div>
+              <h3>Seguimiento Diario</h3>
+              <p>Monitorea tus progresos con analíticas detalladas y simples.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-icon">🍃</div>
+              <h3>Hábitos Saludables</h3>
+              <p>Rutinas diseñadas para alinear tus necesidades con tu estilo de vida.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section" id="comunidad">
+        <div class="container">
+          <div class="section-center">
+            <h2>Historias de éxito</h2>
+            <p>Personas que transformaron su vida con nuestro método.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <img src="img/avatar-elena.png" alt="Elena Rodríguez" />
+
+              <div class="testimonial-content">
+                <div class="stars">★★★★★</div>
+
+                <p>
+                  “VerdeSano cambió mi relación con la comida. No se trata de dieta,
+                  sino de aprender a nutrirme. He perdido 8kg y mi energía está por las
+                  nubes.”
+                </p>
+
+                <h3>Elena Rodríguez</h3>
+                <span>Cliente desde 2023</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <img src="img/avatar-marcos.png" alt="Marcos Valero" />
+
+              <div class="testimonial-content">
+                <div class="stars">★★★★★</div>
+
+                <p>
+                  “Las recetas son increíbles y fáciles de seguir. Como deportista,
+                  encontrar una plataforma que entienda mis requerimientos fue un game
+                  changer.”
+                </p>
+
+                <h3>Marcos Valero</h3>
+                <span>Entusiasta Fitness</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="planes">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-content">
+              <h2>¿Listo para empezar tu viaje orgánico?</h2>
+
+              <p>
+                Únete a más de 15,000 personas que ya están mejorando su calidad de vida
+                hoy mismo.
+              </p>
+
+              <div class="cta-buttons">
+                <a href="#" class="btn btn-white">Crear mi cuenta gratis</a>
+                <a href="#" class="btn btn-transparent">Ver planes premium</a>
+              </div>
+            </div>
+
+            <div class="cta-image">
+              <img src="img/app-mockup.png" alt="Aplicación móvil VerdeSano" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sec-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+            <a href="#" class="footer-logo" aria-label="Ir al inicio">
+                <img src="img/logo1.png" alt="Logo VerdeSano" />
+            </a>
+
+          <p>
+            Liderando la revolución del bienestar orgánico mediante tecnología y nutrición
+            consciente para un futuro más saludable.
+          </p>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="Twitter">♥</a>
+            <a href="#" aria-label="Facebook">f</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Plataforma</h3>
+
+          <ul>
+            <li><a href="#">Planes Nutricionales</a></li>
+            <li><a href="#">Calculadora de Macros</a></li>
+            <li><a href="#">App Móvil</a></li>
+            <li><a href="#">Blog de Bienestar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Comunidad</h3>
+
+          <ul>
+            <li><a href="#">Recetas Compartidas</a></li>
+            <li><a href="#">Foros de Apoyo</a></li>
+            <li><a href="#">Eventos Locales</a></li>
+            <li><a href="#">Embajadores</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Boletín</h3>
+
+          <p>Recibe tips semanales y ofertas exclusivas.</p>
+
+          <form class="newsletter-form" action="#" method="get">
+            <input type="email" placeholder="Email" required />
+            <button type="submit" aria-label="Enviar correo">➤</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 VerdeSano Brand Guidelines • Version 1.0.4</p>
+        <div>
+          <span>Design: Jeferson Aguilar Aguayo</span>
+          <span>Framework: Tailwind CSS</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+  </body>
+</html>
